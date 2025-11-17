@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+     {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>My Image Gallery</h1>
+
+
+
+    <div class="Gallery">
+        <div class="image">
+            <img src="{% static 'Bmw m5.jpg' %}">
+            <p>BMW M5</p>
+        </div>
+        <div class="image">
+            <img src="{% static 'Dominar 400.jpg' %}">
+            <p>Dominar 400</p>
+        </div>
+        <div class="image">
+            <img src="{% static 'Iphone 17 pro.jpg' %}">
+            <p>Iphone 17 pro</p>
+        </div>
+
+        <a href="{% url 'contact' %}"></a>
+
+    </div>
+
+    
+    
+</body>
+</html>
